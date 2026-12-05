@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./portada-arana-rgb.png">
-  <img alt="Araña multicolor de neón con efecto glitch sobre fondo negro" src="./portada-arana-rgb-animada.gif" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./portada-arana-formacion.png">
+  <img alt="Hola, soy Alberto. Técnico Superior en Desarrollo de Aplicaciones Web. ASIR en curso. Araña multicolor con glitch." src="./portada-arana-formacion-animada.gif" width="100%">
 </picture>
 
 # Alberto Marquez
