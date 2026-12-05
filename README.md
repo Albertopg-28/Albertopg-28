@@ -7,6 +7,10 @@ Titulado en **Sistemas Microinformáticos y Redes (SMR)** y **Desarrollo de Apli
   <img alt="Araña rosa y lila con efecto glitch sobre fondo negro" src="./portada-arana-glitch-en-movimiento.gif" width="600">
 </picture>
 
+## Tecnologías en formación
+
+Actualmente curso ASIR y estoy aprendiendo administración de sistemas con **Windows Server, Linux y Windows**, además de bases de datos con **SQL**.
+
 ## Proyecto destacado
 
 **CRM-N8N** · Proyecto en equipo durante mis prácticas de DAW.
