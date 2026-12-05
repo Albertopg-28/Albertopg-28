@@ -1,6 +1,16 @@
+# Alberto Marquez
+
+Titulado en **Sistemas Microinformáticos y Redes (SMR)** y **Desarrollo de Aplicaciones Web (DAW)**. Actualmente curso **Administración de Sistemas Informáticos en Red (ASIR)**.
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./portada-arana-neon.png">
-  <img alt="Hola, soy Alberto (@Albertopg-28). Araña rosa y lila sobre fondo negro." src="./portada-arana-glitch-en-movimiento.gif">
+  <img alt="Araña rosa y lila con efecto glitch sobre fondo negro" src="./portada-arana-glitch-en-movimiento.gif" width="600">
 </picture>
 
-Aquí compartiré mis prácticas de programación y los proyectos que vaya construyendo.
+## Proyecto destacado
+
+**CRM-N8N** · Proyecto en equipo durante mis prácticas de DAW.
+
+Desarrollamos una aplicación web para gestionar clientes, facturas e incidencias. Incluye un panel de seguimiento, generación de facturas en PDF e integración con n8n para automatizar notificaciones.
+
+El proyecto utiliza **PHP, Laravel, Blade, Tailwind CSS y n8n**.
