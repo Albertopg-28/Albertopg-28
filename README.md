@@ -1,11 +1,11 @@
-# Alberto Marquez
-
-Titulado en **Sistemas Microinformáticos y Redes (SMR)** y **Desarrollo de Aplicaciones Web (DAW)**. Actualmente curso **Administración de Sistemas Informáticos en Red (ASIR)**.
-
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./portada-arana-neon.png">
   <img alt="Araña rosa y lila con efecto glitch sobre fondo negro" src="./portada-arana-glitch-en-movimiento.gif" width="600">
 </picture>
+
+# Alberto Marquez
+
+Titulado en **Sistemas Microinformáticos y Redes (SMR)** y **Desarrollo de Aplicaciones Web (DAW)**. Actualmente curso **Administración de Sistemas Informáticos en Red (ASIR)**.
 
 ## Tecnologías en formación
 
