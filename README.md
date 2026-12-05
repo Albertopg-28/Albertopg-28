@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./portada-arana-neon.png">
-  <img alt="Araña rosa y lila con efecto glitch sobre fondo negro" src="./portada-arana-glitch-en-movimiento.gif" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./portada-arana-rgb.png">
+  <img alt="Araña multicolor de neón con efecto glitch sobre fondo negro" src="./portada-arana-rgb-animada.gif" width="100%">
 </picture>
 
 # Alberto Marquez
