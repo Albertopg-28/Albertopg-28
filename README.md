@@ -20,8 +20,6 @@ Desarrollamos una aplicación web para gestionar clientes, facturas e incidencia
 El proyecto utiliza **PHP, Laravel, Blade, Tailwind CSS y n8n**.
 
 
-![Panel del CRM-N8N con métricas de clientes, facturas e incidencias](./crm-n8n-panel.png)
-
 [Descargar el código del CRM-N8N (ZIP)](https://github.com/Albertopg-28/Albertopg-28/blob/main/CRM-N8N-codigo-sin-datos.zip?raw=true)
 
-La descarga incluye instrucciones para ejecutarlo en local con SQLite. La base de datos empieza vacía para que puedas probarlo con datos ficticios.
+Dentro del ZIP, la carpeta `demostracion` reúne la explicación del proyecto y cuatro capturas. El README del ZIP explica cómo ejecutarlo en local con SQLite.
