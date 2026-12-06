@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./portada-arana-neon-suave.png">
-  <img alt="Hola, soy Alberto. Técnico Superior en Desarrollo de Aplicaciones Web. ASIR en curso. Araña multicolor con glitch." src="./portada-arana-neon-suave-animada.gif" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./portada-arana-humo-lila.png">
+  <img alt="Hola, soy Alberto. Técnico Superior en Desarrollo de Aplicaciones Web. ASIR en curso. Araña multicolor con glitch." src="./portada-arana-humo-lila-animada.gif" width="100%">
 </picture>
 
 # Alberto Marquez
