@@ -9,7 +9,13 @@
 
 ## Tecnologías en formación
 
-🖥️ Actualmente curso ASIR y estoy aprendiendo administración de sistemas con **Windows Server, Linux y Windows**, además de bases de datos con **SQL**.
+🖥️ **Primero de ASIR**
+
+- **Sistemas operativos:** Linux, Windows y Windows Server. Instalación, virtualización, usuarios y permisos.
+- **Redes:** TCP/IP, direccionamiento y subredes, switches, routers y VLAN.
+- **Bases de datos:** SQL, consultas y diseño de bases de datos relacionales.
+- **Lenguajes de marcas:** HTML, CSS y XML.
+- **Hardware:** componentes, montaje y diagnóstico de equipos.
 
 ## Proyecto destacado
 
