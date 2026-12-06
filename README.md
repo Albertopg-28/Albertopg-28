@@ -5,21 +5,21 @@
 
 # Alberto Marquez
 
-Titulado en **Sistemas Microinformáticos y Redes (SMR)** y **Desarrollo de Aplicaciones Web (DAW)**. Actualmente curso **Administración de Sistemas Informáticos en Red (ASIR)**.
+🎓 Titulado en **Sistemas Microinformáticos y Redes (SMR)** y **Desarrollo de Aplicaciones Web (DAW)**. Actualmente curso **Administración de Sistemas Informáticos en Red (ASIR)**.
 
 ## Tecnologías en formación
 
-Actualmente curso ASIR y estoy aprendiendo administración de sistemas con **Windows Server, Linux y Windows**, además de bases de datos con **SQL**.
+🖥️ Actualmente curso ASIR y estoy aprendiendo administración de sistemas con **Windows Server, Linux y Windows**, además de bases de datos con **SQL**.
 
 ## Proyecto destacado
 
-**CRM-N8N** · Proyecto en equipo durante mis prácticas de DAW.
+🧩 **CRM-N8N** · Proyecto en equipo durante mis prácticas de DAW.
 
 Desarrollamos una aplicación web para gestionar clientes, facturas e incidencias. Incluye un panel de seguimiento, generación de facturas en PDF e integración con n8n para automatizar notificaciones.
 
 El proyecto utiliza **PHP, Laravel, Blade, Tailwind CSS y n8n**.
 
 
-[Descargar el código del CRM-N8N (ZIP)](https://github.com/Albertopg-28/Albertopg-28/blob/main/CRM-N8N-codigo-sin-datos.zip?raw=true)
+📦 [Descargar el código del CRM-N8N (ZIP)](https://github.com/Albertopg-28/Albertopg-28/blob/main/CRM-N8N-codigo-sin-datos.zip?raw=true)
 
 Dentro del ZIP, la carpeta `demostracion` reúne la explicación del proyecto y cuatro capturas. El README del ZIP explica cómo ejecutarlo en local con SQLite.
