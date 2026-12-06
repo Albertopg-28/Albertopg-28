@@ -18,3 +18,8 @@ Actualmente curso ASIR y estoy aprendiendo administración de sistemas con **Win
 Desarrollamos una aplicación web para gestionar clientes, facturas e incidencias. Incluye un panel de seguimiento, generación de facturas en PDF e integración con n8n para automatizar notificaciones.
 
 El proyecto utiliza **PHP, Laravel, Blade, Tailwind CSS y n8n**.
+
+
+[Descargar el código del CRM-N8N (ZIP)](https://github.com/Albertopg-28/Albertopg-28/blob/main/CRM-N8N-codigo-sin-datos.zip?raw=true)
+
+La descarga incluye instrucciones para ejecutarlo en local con SQLite. La base de datos empieza vacía para que puedas probarlo con datos ficticios.
